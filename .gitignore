@@ -1,1 +1,9 @@
-IyDkuLTml7Yv5LiL6L29L+W3peWFt+S6p+eJqe+8jOS4jeWFpeS7k+W6kwpkb3dubG9hZHMvCnJlZmVyZW5jZXMvCnRvb2xzLwpoYXJkd2FyZS8KX3RtcF8qCioubG9nCi5EU19TdG9yZQpUaHVtYnMuZGIK
+# 临时/下载/工具产物，不入仓库
+downloads/
+references/
+tools/
+hardware/
+_tmp_*
+*.log
+.DS_Store
+Thumbs.db

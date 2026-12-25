@@ -1,1 +1,39 @@
-RGVmaW5pdGlvbkJsb2NrICgiIiwgIlNTRFQiLCAyLCAiQ09SUCIsICJBN1NVU0JYIiwgMHgwMDAwMTAwMCkKewogICAgU2NvcGUgKFxfU0IpCiAgICB7CiAgICAgICAgRGV2aWNlIChVU0JYKQogICAgICAgIHsKICAgICAgICAgICAgTmFtZSAoX0FEUiwgWmVybykKICAgICAgICAgICAgTWV0aG9kIChfRFNNLCA0LCBOb3RTZXJpYWxpemVkKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBJZiAoKEFyZzIgPT0gWmVybykpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgUmV0dXJuIChCdWZmZXIgKE9uZSkgeyAweDAzIH0pCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUmV0dXJuIChQYWNrYWdlICgweDA4KQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICJrVVNCU2xlZXBQb3dlclN1cHBseSIsCiAgICAgICAgICAgICAgICAgICAgMHgxM0VDLAogICAgICAgICAgICAgICAgICAgICJrVVNCU2xlZXBQb3J0Q3VycmVudExpbWl0IiwKICAgICAgICAgICAgICAgICAgICAweDA4MzQsCiAgICAgICAgICAgICAgICAgICAgImtVU0JXYWtlUG93ZXJTdXBwbHkiLAogICAgICAgICAgICAgICAgICAgIDB4MTNFQywKICAgICAgICAgICAgICAgICAgICAia1VTQldha2VQb3J0Q3VycmVudExpbWl0IiwKICAgICAgICAgICAgICAgICAgICAweDA4MzQKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE1ldGhvZCAoX1NUQSwgMCwgTm90U2VyaWFsaXplZCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgSWYgKF9PU0kgKCJEYXJ3aW4iKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBSZXR1cm4gKDB4MEYpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUmV0dXJuIChaZXJvKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9DQo=
+DefinitionBlock ("", "SSDT", 2, "CORP", "A7SUSBX", 0x00001000)
+{
+    Scope (\_SB)
+    {
+        Device (USBX)
+        {
+            Name (_ADR, Zero)
+            Method (_DSM, 4, NotSerialized)
+            {
+                If ((Arg2 == Zero))
+                {
+                    Return (Buffer (One) { 0x03 })
+                }
+
+                Return (Package (0x08)
+                {
+                    "kUSBSleepPowerSupply",
+                    0x13EC,
+                    "kUSBSleepPortCurrentLimit",
+                    0x0834,
+                    "kUSBWakePowerSupply",
+                    0x13EC,
+                    "kUSBWakePortCurrentLimit",
+                    0x0834
+                })
+            }
+
+            Method (_STA, 0, NotSerialized)
+            {
+                If (_OSI ("Darwin"))
+                {
+                    Return (0x0F)
+                }
+
+                Return (Zero)
+            }
+        }
+    }
+}

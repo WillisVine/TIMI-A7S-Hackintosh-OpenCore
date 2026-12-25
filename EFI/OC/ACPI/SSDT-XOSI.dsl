@@ -1,1 +1,12 @@
-RGVmaW5pdGlvbkJsb2NrICgiIiwgIlNTRFQiLCAyLCAiQ09SUCIsICJBN1NYT1NJIiwgMHgwMDAwMTAwMCkKewogICAgTWV0aG9kIChYT1NJLCAxLCBOb3RTZXJpYWxpemVkKQogICAgewogICAgICAgIElmIChfT1NJICgiRGFyd2luIikpCiAgICAgICAgewogICAgICAgICAgICBSZXR1cm4gKE9uZSkKICAgICAgICB9CgogICAgICAgIFJldHVybiAoWmVybykKICAgIH0KfQo=
+DefinitionBlock ("", "SSDT", 2, "CORP", "A7SXOSI", 0x00001000)
+{
+    Method (XOSI, 1, NotSerialized)
+    {
+        If (_OSI ("Darwin"))
+        {
+            Return (One)
+        }
+
+        Return (Zero)
+    }
+}

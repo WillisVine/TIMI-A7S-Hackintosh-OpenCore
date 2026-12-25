@@ -1,1 +1,400 @@
-Ly8gU1NEVC1CQVRDLmRzbAovLwovLyBCYXNlZCBvbiBodHRwczovL2dpdGh1Yi5jb20vUmVoYWJNYW4vT1MtWC1BQ1BJLUJhdHRlcnktRHJpdmVyL2Jsb2IvbWFzdGVyL1NTRFQtQkFUQy5kc2wKLy8KLy8gQW4gU1NEVCB0byBjb21iaW5lIHR3byBiYXR0ZXJpZXMgaW50byBvbmUKLy8gaW5pdGlhbCB3b3JrL3Rlc3RpbmcgYnkgYWc2OTUyNTYzICh3aXRoIGFzc2lzdGFuY2UgYnkgUmVoYWJNYW4pCi8vIGZpbmFsaXplIGludG8gZ2VuZXJpYyBTU0RUIGJ5IFJlaGFiTWFuCi8vIHNvbWUgY29kZSBjbGVhbnVwL29wdGltaXphdGlvbi9hbmQgYnVnIGZpeGluZyBieSBSZWhhYk1hbgovLyBtb2RpZmljYXRpb25zIHRvIHdvcmsgVmlydHVhbFNNQyBTTUNCYXR0ZXJ5TWFuYWdlciBieSBhcm1lbmlvCi8vIGFkZCBfQklYIChlYXN5LCBmb2xsb3dpbmcgdGhlIG9yaWdpbmFsIGNvZGUgZnJvbSBSZWhhYk1hbikgYnkgYXJtZW5pbwovLwovLyBPUyBYIHN1cHBvcnQgZm9yIG11bHRpcGxlIGJhdHRlcmllcyBpcyBhIGJpdCBidWdneS4KLy8gVGhpcyBTU0RUIGNhbiBiZSB1c2VkIHRvIGNvbWJpbmUgdHdvIGJhdHRlcmllcyBpbnRvIG9uZSwKLy8gYXZvaWRpbmcgdGhlIGJ1Z3MuCi8vCi8vIEl0IG1heSBuZWVkIG1vZGlmaWNhdGlvbiBkZXBlbmRpbmcgb24gdGhlIEFDUEkgcGF0aCBvZiB5b3VyCi8vIGV4aXN0aW5nIGJhdHRlcnkgb2JqZWN0cy4KLy8KCi8vIElNUE9SVEFOVDoKLy8KLy8gVG8gdXNlIHRoaXMgU1NEVCwgeW91IG11c3QgYWxzbyBwYXRjaCBhbnkgTm90aWZ5IGZvciBlaXRoZXIgQkFUMCBvciBCQVQxCi8vIG9iamVjdHMuCi8vCi8vIFRoZSBOb3RpZnkgaXMgdXNlZCB0byB0ZWxsIHRoZSBzeXN0ZW0gd2hlbiBhIGJhdHRlcnkgaXMgcmVtb3ZlZCBvciBhZGRlZC4KLy8KLy8gQW55IGNvZGU6Ci8vICAgTm90aWZ5ICguLi5CQVQwLCAuLi4pCi8vICAgICAgICAgLW9yCi8vICAgTm90aWZ5ICguLi5CQVQxLCAuLi4pCi8vCi8vIE11c3QgYmUgY2hhbmdlZCB0bzoKLy8gICBOb3RpZnkgKC4uLkJBVEMsIC4uLikKLy8KLy8gUmVmZXIgdG8gRHVhbCBCYXR0ZXJ5IFN1cHBvcnQubWQgZm9yIHBhdGNoaW5nIGRldGFpbHMKLy8KCkRlZmluaXRpb25CbG9jayAoIiIsICJTU0RUIiwgMiwgIkFDRFQiLCAiQkFUQyIsIDB4MDAwMDAwMDApCnsKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQywgRGV2aWNlT2JqKQogICAgRXh0ZXJuYWwgKF9TQl8uUENJMC5MUENCLkVDLkJBVDAsIERldmljZU9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQwLl9CSUYsIE1ldGhvZE9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQwLl9CSVgsIE1ldGhvZE9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQwLl9CU1QsIE1ldGhvZE9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQwLl9ISUQsIEludE9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQwLl9TVEEsIE1ldGhvZE9iaikKICAgIEV4dGVybmFsIChfU0JfLlBDSTAuTFBDQi5FQy5CQVQxLCBEZXZpY2VPYmopCiAgICBFeHRlcm5hbCAoX1NCXy5QQ0kwLkxQQ0IuRUMuQkFUMS5fQklGLCBNZXRob2RPYmopCiAgICBFeHRlcm5hbCAoX1NCXy5QQ0kwLkxQQ0IuRUMuQkFUMS5fQklYLCBNZXRob2RPYmopCiAgICBFeHRlcm5hbCAoX1NCXy5QQ0kwLkxQQ0IuRUMuQkFUMS5fQlNULCBNZXRob2RPYmopCiAgICBFeHRlcm5hbCAoX1NCXy5QQ0kwLkxQQ0IuRUMuQkFUMS5fSElELCBJbnRPYmopCiAgICBFeHRlcm5hbCAoX1NCXy5QQ0kwLkxQQ0IuRUMuQkFUMS5fU1RBLCBNZXRob2RPYmopCgogICAgU2NvcGUgKFxfU0IuUENJMC5MUENCLkVDKQogICAgewogICAgICAgIERldmljZSAoQkFUQykKICAgICAgICB7CiAgICAgICAgICAgIE5hbWUgKF9ISUQsIEVpc2FJZCAoIlBOUDBDMEEiKSkKICAgICAgICAgICAgTmFtZSAoX1VJRCwgMHgwMikKCiAgICAgICAgICAgIE1ldGhvZCAoX0lOSSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgSWYgKF9PU0kgKCJEYXJ3aW4iKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAvLyBkaXNhYmxlIG9yaWdpbmFsIGJhdHRlcnkgb2JqZWN0cyBieSBzZXR0aW5nIGludmFsaWQgX0hJRAogICAgICAgICAgICAgICAgICAgIF5eQkFUMC5fSElEID0gMAogICAgICAgICAgICAgICAgICAgIF5eQkFUMS5fSElEID0gMAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBNZXRob2QgKF9TVEEpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIElmIChfT1NJICgiRGFyd2luIikpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gY2FsbCBvcmlnaW5hbCBfU1RBIGZvciBCQVQwIGFuZCBCQVQxCiAgICAgICAgICAgICAgICAgICAgLy8gcmVzdWx0IGlzIGJpdHdpc2UgT1IgYmV0d2VlbiB0aGVtCiAgICAgICAgICAgICAgICAgICAgUmV0dXJuICheXkJBVDAuX1NUQSAoKSB8IF5eQkFUMS5fU1RBICgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRWxzZQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIFJldHVybiAoWmVybykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgTWV0aG9kIChfQklGKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAvLyBMb2NhbDAgQkFUMC5fQklGCiAgICAgICAgICAgICAgICAvLyBMb2NhbDEgQkFUMS5fQklGCiAgICAgICAgICAgICAgICAvLyBMb2NhbDIgQkFUMC5fU1RBCiAgICAgICAgICAgICAgICAvLyBMb2NhbDMgQkFUMS5fU1RBCiAgICAgICAgICAgICAgICAvLyBMb2NhbDQvTG9jYWw1IHNjcmF0Y2gKCiAgICAgICAgICAgICAgICAvLyBnYXRoZXIgYW5kIHZhbGlkYXRlIGRhdGEgZnJvbSBCQVQwCiAgICAgICAgICAgICAgICBMb2NhbDAgPSBeXkJBVDAuX0JJRiAoKQogICAgICAgICAgICAgICAgTG9jYWwyID0gXl5CQVQwLl9TVEEgKCkKICAgICAgICAgICAgICAgIElmICgweDFmID09IExvY2FsMikKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAvLyBjaGVjayBmb3IgaW52YWxpZCBkZXNpZ24gY2FwYWNpdHkKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDAgWzFdKQogICAgICAgICAgICAgICAgICAgIElmICghTG9jYWw0IHx8IE9uZXMgPT0gTG9jYWw0KSB7IExvY2FsMiA9IDA7IH0KICAgICAgICAgICAgICAgICAgICAvLyBjaGVjayBmb3IgaW52YWxpZCBsYXN0IGZ1bGwgY2hhcmdlIGNhcGFjaXR5CiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsyXSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDIgPSAwOyB9CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgZGVzaWduIHZvbHRhZ2UKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDAgWzRdKQogICAgICAgICAgICAgICAgICAgIElmICghTG9jYWw0IHx8IE9uZXMgPT0gTG9jYWw0KSB7IExvY2FsMiA9IDA7IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIGdhdGhlciBhbmQgdmFsaWRhdGUgZGF0YSBmcm9tIEJBVDEKICAgICAgICAgICAgICAgIExvY2FsMSA9IF5eQkFUMS5fQklGICgpCiAgICAgICAgICAgICAgICBMb2NhbDMgPSBeXkJBVDEuX1NUQSAoKQogICAgICAgICAgICAgICAgSWYgKDB4MWYgPT0gTG9jYWwzKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIC8vIGNoZWNrIGZvciBpbnZhbGlkIGRlc2lnbiBjYXBhY2l0eQogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMSBbMV0pCiAgICAgICAgICAgICAgICAgICAgSWYgKCFMb2NhbDQgfHwgT25lcyA9PSBMb2NhbDQpIHsgTG9jYWwzID0gMDsgfQogICAgICAgICAgICAgICAgICAgIC8vIGNoZWNrIGZvciBpbnZhbGlkIGxhc3QgZnVsbCBjaGFyZ2UgY2FwYWNpdHkKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDEgWzJdKQogICAgICAgICAgICAgICAgICAgIElmICghTG9jYWw0IHx8IE9uZXMgPT0gTG9jYWw0KSB7IExvY2FsMyA9IDA7IH0KICAgICAgICAgICAgICAgICAgICAvLyBjaGVjayBmb3IgaW52YWxpZCBkZXNpZ24gdm9sdGFnZQogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMSBbNF0pCiAgICAgICAgICAgICAgICAgICAgSWYgKCFMb2NhbDQgfHwgT25lcyA9PSBMb2NhbDQpIHsgTG9jYWwzID0gMDsgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLy8gZmluZCBwcmltYXJ5IGFuZCBzZWNvbmRhcnkgYmF0dGVyeQogICAgICAgICAgICAgICAgSWYgKDB4MWYgIT0gTG9jYWwyICYmIDB4MWYgPT0gTG9jYWwzKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIC8vIG1ha2UgcHJpbWFyeSB1c2UgQkFUMSBkYXRhCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwID0gTG9jYWwxIC8vIEJBVDEuX0JJRiByZXN1bHQKICAgICAgICAgICAgICAgICAgICBMb2NhbDIgPSBMb2NhbDMgLy8gQkFUMS5fU1RBIHJlc3VsdAogICAgICAgICAgICAgICAgICAgIExvY2FsMyA9IDAgIC8vIG5vIHNlY29uZGFyeSBiYXR0ZXJ5CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBjb21iaW5lIGJhdHRlcmllcyBpbnRvIExvY2FsMCByZXN1bHQgaWYgcG9zc2libGUKICAgICAgICAgICAgICAgIElmICgweDFmID09IExvY2FsMiAmJiAweDFmID09IExvY2FsMykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAvLyBfQklGIDAgUG93ZXIgVW5pdCAtIGxlYXZlIEJBVDAgdmFsdWUKICAgICAgICAgICAgICAgICAgICAvLyBfQklGIDEgRGVzaWduIENhcGFjaXR5IC0gYWRkIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsxXSkKICAgICAgICAgICAgICAgICAgICBMb2NhbDUgPSBEZXJlZk9mIChMb2NhbDEgWzFdKQogICAgICAgICAgICAgICAgICAgIElmICgweGZmZmZmZmZmICE9IExvY2FsNCAmJiAweGZmZmZmZmZmICE9IExvY2FsNSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMV0gPSBMb2NhbDQgKyBMb2NhbDUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJRiAyIExhc3QgRnVsbCBDaGFyZ2UgQ2FwYWNpdHkgLSBhZGQgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDAgWzJdKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbMl0pCiAgICAgICAgICAgICAgICAgICAgSWYgKDB4ZmZmZmZmZmYgIT0gTG9jYWw0ICYmIDB4ZmZmZmZmZmYgIT0gTG9jYWw1KQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFsyXSA9IExvY2FsNCArIExvY2FsNQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAvLyBfQklGIDMgQmF0dGVyeSBUZWNobm9sb2d5IC0gbGVhdmUgQkFUMCB2YWx1ZQogICAgICAgICAgICAgICAgICAgIC8vIF9CSUYgNCBEZXNpZ24gVm9sdGFnZSAtIGF2ZXJhZ2UgYmV0d2VlbiBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMCBbNF0pCiAgICAgICAgICAgICAgICAgICAgTG9jYWw1ID0gRGVyZWZPZiAoTG9jYWwxIFs0XSkKICAgICAgICAgICAgICAgICAgICBJZiAoMHhmZmZmZmZmZiAhPSBMb2NhbDQgJiYgMHhmZmZmZmZmZiAhPSBMb2NhbDUpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzRdID0gKExvY2FsNCArIExvY2FsNSkgLyAyCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC8vIF9CSUYgNSBEZXNpZ24gQ2FwYWNpdHkgb2YgV2FybmluZyAtIGFkZCBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbNV0gPSBEZXJlZk9mIChMb2NhbDAgWzVdKSArIERlcmVmT2YgKExvY2FsMSBbNV0pCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJRiA2IERlc2lnbiBDYXBhY2l0eSBvZiBMb3cgLSBhZGQgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzZdID0gRGVyZWZPZiAoTG9jYWwwIFs2XSkgKyBEZXJlZk9mIChMb2NhbDEgWzZdKQogICAgICAgICAgICAgICAgICAgIC8vIF9CSUYgNyBCYXR0ZXJ5IENhcGFjaXR5IEdyYW51bGFyaXR5IDEgLSBhZGQgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDAgWzddKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbN10pCiAgICAgICAgICAgICAgICAgICAgSWYgKDB4ZmZmZmZmZmYgIT0gTG9jYWw0ICYmIDB4ZmZmZmZmZmYgIT0gTG9jYWw1KQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFs3XSA9IExvY2FsNCArIExvY2FsNQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAvLyBfQklGIDggQmF0dGVyeSBDYXBhY2l0eSBHcmFudWxhcml0eSAyIC0gYWRkIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFs4XSkKICAgICAgICAgICAgICAgICAgICBMb2NhbDUgPSBEZXJlZk9mIChMb2NhbDEgWzhdKQogICAgICAgICAgICAgICAgICAgIElmICgweGZmZmZmZmZmICE9IExvY2FsNCAmJiAweGZmZmZmZmZmICE9IExvY2FsNSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsMCBbOF0gPSBMb2NhbDQgKyBMb2NhbDUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJRiA5IE1vZGVsIE51bWJlciAtIGNvbmNhdGVuYXRlIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFsweDA5XSA9IENvbmNhdGVuYXRlIChDb25jYXRlbmF0ZSAoRGVyZWZPZiAoTG9jYWwwIFsweDA5XSksICIgLyAiKSwgRGVyZWZPZiAoTG9jYWwxIFsweDA5XSkpCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJRiBhIFNlcmlhbCBOdW1iZXIgLSBjb25jYXRlbmF0ZSBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHgwYV0gPSBDb25jYXRlbmF0ZSAoQ29uY2F0ZW5hdGUgKERlcmVmT2YgKExvY2FsMCBbMHgwYV0pLCAiIC8gIiksIERlcmVmT2YgKExvY2FsMSBbMHgwYV0pKQogICAgICAgICAgICAgICAgICAgIC8vIF9CSUYgYiBCYXR0ZXJ5IFR5cGUgLSBjb25jYXRlbmF0ZSBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHgwYl0gPSBDb25jYXRlbmF0ZSAoQ29uY2F0ZW5hdGUgKERlcmVmT2YgKExvY2FsMCBbMHgwYl0pLCAiIC8gIiksIERlcmVmT2YgKExvY2FsMSBbMHgwYl0pKQogICAgICAgICAgICAgICAgICAgIC8vIF9CSUYgYyBPRU0gSW5mb3JtYXRpb24gLSBjb25jYXRlbmF0ZSBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHgwY10gPSBDb25jYXRlbmF0ZSAoQ29uY2F0ZW5hdGUgKERlcmVmT2YgKExvY2FsMCBbMHgwY10pLCAiIC8gIiksIERlcmVmT2YgKExvY2FsMSBbMHgwY10pKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFJldHVybiAoTG9jYWwwKQogICAgICAgICAgICB9IC8vIF9CSUYKCiAgICAgICAgICAgIE1ldGhvZCAoX0JJWCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgLy8gTG9jYWwwIEJBVDAuX0JJWAogICAgICAgICAgICAgICAgLy8gTG9jYWwxIEJBVDEuX0JJWAogICAgICAgICAgICAgICAgLy8gTG9jYWwyIEJBVDAuX1NUQQogICAgICAgICAgICAgICAgLy8gTG9jYWwzIEJBVDEuX1NUQQogICAgICAgICAgICAgICAgLy8gTG9jYWw0L0xvY2FsNSBzY3JhdGNoCgogICAgICAgICAgICAgICAgLy8gZ2F0aGVyIGFuZCB2YWxpZGF0ZSBkYXRhIGZyb20gQkFUMAogICAgICAgICAgICAgICAgTG9jYWwwID0gXl5CQVQwLl9CSVggKCkKICAgICAgICAgICAgICAgIExvY2FsMiA9IF5eQkFUMC5fU1RBICgpCiAgICAgICAgICAgICAgICBJZiAoMHgxZiA9PSBMb2NhbDIpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgZGVzaWduIGNhcGFjaXR5CiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsyXSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDIgPSAwOyB9CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgbGFzdCBmdWxsIGNoYXJnZSBjYXBhY2l0eQogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMCBbM10pCiAgICAgICAgICAgICAgICAgICAgSWYgKCFMb2NhbDQgfHwgT25lcyA9PSBMb2NhbDQpIHsgTG9jYWwyID0gMDsgfQogICAgICAgICAgICAgICAgICAgIC8vIGNoZWNrIGZvciBpbnZhbGlkIGRlc2lnbiB2b2x0YWdlCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFs1XSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDIgPSAwOyB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBnYXRoZXIgYW5kIHZhbGlkYXRlIGRhdGEgZnJvbSBCQVQxCiAgICAgICAgICAgICAgICBMb2NhbDEgPSBeXkJBVDEuX0JJWCAoKQogICAgICAgICAgICAgICAgTG9jYWwzID0gXl5CQVQxLl9TVEEgKCkKICAgICAgICAgICAgICAgIElmICgweDFmID09IExvY2FsMykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAvLyBjaGVjayBmb3IgaW52YWxpZCBkZXNpZ24gY2FwYWNpdHkKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDEgWzJdKQogICAgICAgICAgICAgICAgICAgIElmICghTG9jYWw0IHx8IE9uZXMgPT0gTG9jYWw0KSB7IExvY2FsMyA9IDA7IH0KICAgICAgICAgICAgICAgICAgICAvLyBjaGVjayBmb3IgaW52YWxpZCBsYXN0IGZ1bGwgY2hhcmdlIGNhcGFjaXR5CiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwxIFszXSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDMgPSAwOyB9CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgZGVzaWduIHZvbHRhZ2UKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDEgWzVdKQogICAgICAgICAgICAgICAgICAgIElmICghTG9jYWw0IHx8IE9uZXMgPT0gTG9jYWw0KSB7IExvY2FsMyA9IDA7IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIGZpbmQgcHJpbWFyeSBhbmQgc2Vjb25kYXJ5IGJhdHRlcnkKICAgICAgICAgICAgICAgIElmICgweDFmICE9IExvY2FsMiAmJiAweDFmID09IExvY2FsMykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAvLyBtYWtlIHByaW1hcnkgdXNlIEJBVDEgZGF0YQogICAgICAgICAgICAgICAgICAgIExvY2FsMCA9IExvY2FsMSAvLyBCQVQxLl9CSVggcmVzdWx0CiAgICAgICAgICAgICAgICAgICAgTG9jYWwyID0gTG9jYWwzIC8vIEJBVDEuX1NUQSByZXN1bHQKICAgICAgICAgICAgICAgICAgICBMb2NhbDMgPSAwICAvLyBubyBzZWNvbmRhcnkgYmF0dGVyeQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLy8gY29tYmluZSBiYXR0ZXJpZXMgaW50byBMb2NhbDAgcmVzdWx0IGlmIHBvc3NpYmxlCiAgICAgICAgICAgICAgICBJZiAoMHgxZiA9PSBMb2NhbDIgJiYgMHgxZiA9PSBMb2NhbDMpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAwIFJldmlzaW9uIC0gbGVhdmUgQkFUMCB2YWx1ZQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggMSBQb3dlciBVbml0IC0gbGVhdmUgQkFUMCB2YWx1ZQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggMiBEZXNpZ24gQ2FwYWNpdHkgLSBhZGQgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDQgPSBEZXJlZk9mIChMb2NhbDAgWzJdKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbMl0pCiAgICAgICAgICAgICAgICAgICAgSWYgKDB4ZmZmZmZmZmYgIT0gTG9jYWw0ICYmIDB4ZmZmZmZmZmYgIT0gTG9jYWw1KQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFsyXSA9IExvY2FsNCArIExvY2FsNQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAvLyBfQklYIDMgTGFzdCBGdWxsIENoYXJnZSBDYXBhY2l0eSAtIGFkZCBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMCBbM10pCiAgICAgICAgICAgICAgICAgICAgTG9jYWw1ID0gRGVyZWZPZiAoTG9jYWwxIFszXSkKICAgICAgICAgICAgICAgICAgICBJZiAoMHhmZmZmZmZmZiAhPSBMb2NhbDQgJiYgMHhmZmZmZmZmZiAhPSBMb2NhbDUpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzNdID0gTG9jYWw0ICsgTG9jYWw1CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggNCBCYXR0ZXJ5IFRlY2hub2xvZ3kgLSBsZWF2ZSBCQVQwIHZhbHVlCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCA1IERlc2lnbiBWb2x0YWdlIC0gYXZlcmFnZSBiZXR3ZWVuIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFs1XSkKICAgICAgICAgICAgICAgICAgICBMb2NhbDUgPSBEZXJlZk9mIChMb2NhbDEgWzVdKQogICAgICAgICAgICAgICAgICAgIElmICgweGZmZmZmZmZmICE9IExvY2FsNCAmJiAweGZmZmZmZmZmICE9IExvY2FsNSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsMCBbNV0gPSAoTG9jYWw0ICsgTG9jYWw1KSAvIDIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCA2IERlc2lnbiBDYXBhY2l0eSBvZiBXYXJuaW5nIC0gYWRkIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFs2XSA9IERlcmVmT2YgKExvY2FsMCBbNl0pICsgRGVyZWZPZiAoTG9jYWwxIFs2XSkKICAgICAgICAgICAgICAgICAgICAvLyBfQklYIDcgRGVzaWduIENhcGFjaXR5IG9mIExvdyAtIGFkZCBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbN10gPSBEZXJlZk9mIChMb2NhbDAgWzddKSArIERlcmVmT2YgKExvY2FsMSBbN10pCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCA4IEN5Y2xlIENvdW50IC0gYXZlcmFnZSBiZXR3ZWVuIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFs4XSkKICAgICAgICAgICAgICAgICAgICBMb2NhbDUgPSBEZXJlZk9mIChMb2NhbDEgWzhdKQogICAgICAgICAgICAgICAgICAgIElmICgweGZmZmZmZmZmICE9IExvY2FsNCAmJiAweGZmZmZmZmZmICE9IExvY2FsNSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsMCBbOF0gPSAoTG9jYWw0ICsgTG9jYWw1KSAvIDIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCA5IE1lYXN1cmVtZW50IEFjY3VyYWN5IC0gYXZlcmFnZSBiZXR3ZWVuIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFs5XSA9IChEZXJlZk9mIChMb2NhbDAgWzldKSArIERlcmVmT2YgKExvY2FsMSBbOV0pKSAvIDIKICAgICAgICAgICAgICAgICAgICAvLyBfQklYIDB4YSBNYXggU2FtcGxpbmcgVGltZSAtIGF2ZXJhZ2UgYmV0d2VlbiBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMCBbMHhhXSkKICAgICAgICAgICAgICAgICAgICBMb2NhbDUgPSBEZXJlZk9mIChMb2NhbDEgWzB4YV0pCiAgICAgICAgICAgICAgICAgICAgSWYgKDB4ZmZmZmZmZmYgIT0gTG9jYWw0ICYmIDB4ZmZmZmZmZmYgIT0gTG9jYWw1KQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFsweGFdID0gKExvY2FsNCArIExvY2FsNSkgLyAyCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggMHhiIE1pbiBTYW1wbGluZyBUaW1lIC0gYXZlcmFnZSBiZXR3ZWVuIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsweGJdKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbMHhiXSkKICAgICAgICAgICAgICAgICAgICBJZiAoMHhmZmZmZmZmZiAhPSBMb2NhbDQgJiYgMHhmZmZmZmZmZiAhPSBMb2NhbDUpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzB4Yl0gPSAoTG9jYWw0ICsgTG9jYWw1KSAvIDIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAweGMgTWF4IEF2ZXJhZ2luZyBJbnRlcnZhbCAtIGF2ZXJhZ2UgYmV0d2VlbiBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHhjXSA9IChEZXJlZk9mIChMb2NhbDAgWzB4Y10pICsgRGVyZWZPZiAoTG9jYWwxIFsweGNdKSkgLyAyCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAweGQgTWluIEF2ZXJhZ2luZyBJbnRlcnZhbCAtIGF2ZXJhZ2UgYmV0d2VlbiBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHhkXSA9IChEZXJlZk9mIChMb2NhbDAgWzB4ZF0pICsgRGVyZWZPZiAoTG9jYWwxIFsweGRdKSkgLyAyCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAweGUgQmF0dGVyeSBDYXBhY2l0eSBHcmFudWxhcml0eSAxIC0gYWRkIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsweGVdKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbMHhlXSkKICAgICAgICAgICAgICAgICAgICBJZiAoMHhmZmZmZmZmZiAhPSBMb2NhbDQgJiYgMHhmZmZmZmZmZiAhPSBMb2NhbDUpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzB4ZV0gPSBMb2NhbDQgKyBMb2NhbDUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAweGYgQmF0dGVyeSBDYXBhY2l0eSBHcmFudWxhcml0eSAyIC0gYWRkIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsweGZdKQogICAgICAgICAgICAgICAgICAgIExvY2FsNSA9IERlcmVmT2YgKExvY2FsMSBbMHhmXSkKICAgICAgICAgICAgICAgICAgICBJZiAoMHhmZmZmZmZmZiAhPSBMb2NhbDQgJiYgMHhmZmZmZmZmZiAhPSBMb2NhbDUpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzB4Zl0gPSBMb2NhbDQgKyBMb2NhbDUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAxMCBNb2RlbCBOdW1iZXIgLSBjb25jYXRlbmF0ZSBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHgxMF0gPSBDb25jYXRlbmF0ZSAoQ29uY2F0ZW5hdGUgKERlcmVmT2YgKExvY2FsMCBbMHgxMF0pLCAiIC8gIiksIERlcmVmT2YgKExvY2FsMSBbMHgxMF0pKQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggMTEgU2VyaWFsIE51bWJlciAtIGNvbmNhdGVuYXRlIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFsweDExXSA9IENvbmNhdGVuYXRlIChDb25jYXRlbmF0ZSAoRGVyZWZPZiAoTG9jYWwwIFsweDExXSksICIgLyAiKSwgRGVyZWZPZiAoTG9jYWwxIFsweDExXSkpCiAgICAgICAgICAgICAgICAgICAgLy8gX0JJWCAxMiBCYXR0ZXJ5IFR5cGUgLSBjb25jYXRlbmF0ZSBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMHgxMl0gPSBDb25jYXRlbmF0ZSAoQ29uY2F0ZW5hdGUgKERlcmVmT2YgKExvY2FsMCBbMHgxMl0pLCAiIC8gIiksIERlcmVmT2YgKExvY2FsMSBbMHgxMl0pKQogICAgICAgICAgICAgICAgICAgIC8vIF9CSVggMTMgT0VNIEluZm9ybWF0aW9uIC0gY29uY2F0ZW5hdGUgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzB4MTNdID0gQ29uY2F0ZW5hdGUgKENvbmNhdGVuYXRlIChEZXJlZk9mIChMb2NhbDAgWzB4MTNdKSwgIiAvICIpLCBEZXJlZk9mIChMb2NhbDEgWzB4MTNdKSkKICAgICAgICAgICAgICAgICAgICAvLyBfQklYIDE0IEJhdHRlcnkgU3dhcHBpbmcgQ2FwYWJpbGl0eSAtIGxlYXZlIEJBVDAgdmFsdWUgZm9yIG5vdwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgUmV0dXJuIChMb2NhbDApCiAgICAgICAgICAgIH0gLy8gX0JJWAoKICAgICAgICAgICAgTWV0aG9kIChfQlNUKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAvLyBMb2NhbDAgQkFUMC5fQlNUCiAgICAgICAgICAgICAgICAvLyBMb2NhbDEgQkFUMS5fQlNUCiAgICAgICAgICAgICAgICAvLyBMb2NhbDIgQkFUMC5fU1RBCiAgICAgICAgICAgICAgICAvLyBMb2NhbDMgQkFUMS5fU1RBCiAgICAgICAgICAgICAgICAvLyBMb2NhbDQvTG9jYWw1IHNjcmF0Y2gKCiAgICAgICAgICAgICAgICAvLyBnYXRoZXIgYmF0dGVyeSBkYXRhIGZyb20gQkFUMAogICAgICAgICAgICAgICAgTG9jYWwwID0gXl5CQVQwLl9CU1QgKCkKICAgICAgICAgICAgICAgIExvY2FsMiA9IF5eQkFUMC5fU1RBICgpCiAgICAgICAgICAgICAgICBJZiAoMHgxZiA9PSBMb2NhbDIpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgcmVtYWluaW5nIGNhcGFjaXR5CiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwwIFsyXSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDIgPSAwOyB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBnYXRoZXIgYmF0dGVyeSBkYXRhIGZyb20gQkFUMQogICAgICAgICAgICAgICAgTG9jYWwxID0gXl5CQVQxLl9CU1QgKCkKICAgICAgICAgICAgICAgIExvY2FsMyA9IF5eQkFUMS5fU1RBICgpCiAgICAgICAgICAgICAgICBJZiAoMHgxZiA9PSBMb2NhbDMpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gY2hlY2sgZm9yIGludmFsaWQgcmVtYWluaW5nIGNhcGFjaXR5CiAgICAgICAgICAgICAgICAgICAgTG9jYWw0ID0gRGVyZWZPZiAoTG9jYWwxIFsyXSkKICAgICAgICAgICAgICAgICAgICBJZiAoIUxvY2FsNCB8fCBPbmVzID09IExvY2FsNCkgeyBMb2NhbDMgPSAwOyB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBmaW5kIHByaW1hcnkgYW5kIHNlY29uZGFyeSBiYXR0ZXJ5CiAgICAgICAgICAgICAgICBJZiAoMHgxZiAhPSBMb2NhbDIgJiYgMHgxZiA9PSBMb2NhbDMpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gbWFrZSBwcmltYXJ5IHVzZSBCQVQxIGRhdGEKICAgICAgICAgICAgICAgICAgICBMb2NhbDAgPSBMb2NhbDEgLy8gQkFUMS5fQlNUIHJlc3VsdAogICAgICAgICAgICAgICAgICAgIExvY2FsMiA9IExvY2FsMyAvLyBCQVQxLl9TVEEgcmVzdWx0CiAgICAgICAgICAgICAgICAgICAgTG9jYWwzID0gMCAgLy8gbm8gc2Vjb25kYXJ5IGJhdHRlcnkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIGNvbWJpbmUgYmF0dGVyaWVzIGludG8gTG9jYWwwIHJlc3VsdCBpZiBwb3NzaWJsZQogICAgICAgICAgICAgICAgSWYgKDB4MWYgPT0gTG9jYWwyICYmIDB4MWYgPT0gTG9jYWwzKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIC8vIF9CU1QgMCAtIEJhdHRlcnkgU3RhdGUgLSBpZiBvbmUgYmF0dGVyeSBpcyBjaGFyZ2luZywgdGhlbiBjaGFyZ2luZywgZWxzZSBkaXNjaGFyZ2luZwogICAgICAgICAgICAgICAgICAgIExvY2FsNCA9IERlcmVmT2YgKExvY2FsMCBbMF0pCiAgICAgICAgICAgICAgICAgICAgTG9jYWw1ID0gRGVyZWZPZiAoTG9jYWwxIFswXSkKICAgICAgICAgICAgICAgICAgICBJZiAoTG9jYWw0ICE9IExvY2FsNSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIElmIChMb2NhbDQgPT0gMiB8fCBMb2NhbDUgPT0gMikKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gMiA9IGNoYXJnaW5nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzBdID0gMgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIEVsc2VJZiAoTG9jYWw0ID09IDEgfHwgTG9jYWw1ID09IDEpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIDEgPSBkaXNjaGFyZ2luZwogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFswXSA9IDEKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBFbHNlSWYgKExvY2FsNCA9PSAzIHx8IExvY2FsNSA9PSAzKQogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzBdID0gMwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIEVsc2VJZiAoTG9jYWw0ID09IDQgfHwgTG9jYWw1ID09IDQpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIGNyaXRpY2FsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzBdID0gNAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIEVsc2VJZiAoTG9jYWw0ID09IDUgfHwgTG9jYWw1ID09IDUpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIGNyaXRpY2FsIGFuZCBkaXNjaGFyZ2luZwogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFswXSA9IDUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAvLyBpZiBub25lIG9mIHRoZSBhYm92ZSwganVzdCBsZWF2ZSBhcyBCQVQwIGlzCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAvLyBfQlNUIDEgLSBCYXR0ZXJ5IFByZXNlbnQgUmF0ZSAtIGFkZCBCQVQwIGFuZCBCQVQxIHZhbHVlcwogICAgICAgICAgICAgICAgICAgIExvY2FsMCBbMV0gPSBEZXJlZk9mIChMb2NhbDAgWzFdKSArIERlcmVmT2YgKExvY2FsMSBbMV0pCiAgICAgICAgICAgICAgICAgICAgLy8gX0JTVCAyIC0gQmF0dGVyeSBSZW1haW5pbmcgQ2FwYWNpdHkgLSBhZGQgQkFUMCBhbmQgQkFUMSB2YWx1ZXMKICAgICAgICAgICAgICAgICAgICBMb2NhbDAgWzJdID0gRGVyZWZPZiAoTG9jYWwwIFsyXSkgKyBEZXJlZk9mIChMb2NhbDEgWzJdKQogICAgICAgICAgICAgICAgICAgIC8vIF9CU1QgMyAtIEJhdHRlcnkgUHJlc2VudCBWb2x0YWdlIC0gYXZlcmFnZSBiZXR3ZWVuIEJBVDAgYW5kIEJBVDEgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgTG9jYWwwIFszXSA9IChEZXJlZk9mIChMb2NhbDAgWzNdKSArIERlcmVmT2YgKExvY2FsMSBbM10pKSAvIDIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFJldHVybiAoTG9jYWwwKQogICAgICAgICAgICB9IC8vIF9CU1QKICAgICAgICB9IC8vIEJBVEMKICAgIH0gLy8gU2NvcGUgKC4uLikKfQovL0VPRgo=
+// SSDT-BATC.dsl
+//
+// Based on https://github.com/RehabMan/OS-X-ACPI-Battery-Driver/blob/master/SSDT-BATC.dsl
+//
+// An SSDT to combine two batteries into one
+// initial work/testing by ag6952563 (with assistance by RehabMan)
+// finalize into generic SSDT by RehabMan
+// some code cleanup/optimization/and bug fixing by RehabMan
+// modifications to work VirtualSMC SMCBatteryManager by armenio
+// add _BIX (easy, following the original code from RehabMan) by armenio
+//
+// OS X support for multiple batteries is a bit buggy.
+// This SSDT can be used to combine two batteries into one,
+// avoiding the bugs.
+//
+// It may need modification depending on the ACPI path of your
+// existing battery objects.
+//
+
+// IMPORTANT:
+//
+// To use this SSDT, you must also patch any Notify for either BAT0 or BAT1
+// objects.
+//
+// The Notify is used to tell the system when a battery is removed or added.
+//
+// Any code:
+//   Notify (...BAT0, ...)
+//         -or
+//   Notify (...BAT1, ...)
+//
+// Must be changed to:
+//   Notify (...BATC, ...)
+//
+// Refer to Dual Battery Support.md for patching details
+//
+
+DefinitionBlock ("", "SSDT", 2, "ACDT", "BATC", 0x00000000)
+{
+    External (_SB_.PCI0.LPCB.EC, DeviceObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0, DeviceObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0._BIF, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0._BIX, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0._BST, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0._HID, IntObj)
+    External (_SB_.PCI0.LPCB.EC.BAT0._STA, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1, DeviceObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1._BIF, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1._BIX, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1._BST, MethodObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1._HID, IntObj)
+    External (_SB_.PCI0.LPCB.EC.BAT1._STA, MethodObj)
+
+    Scope (\_SB.PCI0.LPCB.EC)
+    {
+        Device (BATC)
+        {
+            Name (_HID, EisaId ("PNP0C0A"))
+            Name (_UID, 0x02)
+
+            Method (_INI)
+            {
+                If (_OSI ("Darwin"))
+                {
+                    // disable original battery objects by setting invalid _HID
+                    ^^BAT0._HID = 0
+                    ^^BAT1._HID = 0
+                }
+            }
+
+            Method (_STA)
+            {
+                If (_OSI ("Darwin"))
+                {
+                    // call original _STA for BAT0 and BAT1
+                    // result is bitwise OR between them
+                    Return (^^BAT0._STA () | ^^BAT1._STA ())
+                }
+                Else
+                {
+                    Return (Zero)
+                }
+            }
+
+            Method (_BIF)
+            {
+                // Local0 BAT0._BIF
+                // Local1 BAT1._BIF
+                // Local2 BAT0._STA
+                // Local3 BAT1._STA
+                // Local4/Local5 scratch
+
+                // gather and validate data from BAT0
+                Local0 = ^^BAT0._BIF ()
+                Local2 = ^^BAT0._STA ()
+                If (0x1f == Local2)
+                {
+                    // check for invalid design capacity
+                    Local4 = DerefOf (Local0 [1])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                    // check for invalid last full charge capacity
+                    Local4 = DerefOf (Local0 [2])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                    // check for invalid design voltage
+                    Local4 = DerefOf (Local0 [4])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                }
+                // gather and validate data from BAT1
+                Local1 = ^^BAT1._BIF ()
+                Local3 = ^^BAT1._STA ()
+                If (0x1f == Local3)
+                {
+                    // check for invalid design capacity
+                    Local4 = DerefOf (Local1 [1])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                    // check for invalid last full charge capacity
+                    Local4 = DerefOf (Local1 [2])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                    // check for invalid design voltage
+                    Local4 = DerefOf (Local1 [4])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                }
+                // find primary and secondary battery
+                If (0x1f != Local2 && 0x1f == Local3)
+                {
+                    // make primary use BAT1 data
+                    Local0 = Local1 // BAT1._BIF result
+                    Local2 = Local3 // BAT1._STA result
+                    Local3 = 0  // no secondary battery
+                }
+                // combine batteries into Local0 result if possible
+                If (0x1f == Local2 && 0x1f == Local3)
+                {
+                    // _BIF 0 Power Unit - leave BAT0 value
+                    // _BIF 1 Design Capacity - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [1])
+                    Local5 = DerefOf (Local1 [1])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [1] = Local4 + Local5
+                    }
+                    // _BIF 2 Last Full Charge Capacity - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [2])
+                    Local5 = DerefOf (Local1 [2])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [2] = Local4 + Local5
+                    }
+                    // _BIF 3 Battery Technology - leave BAT0 value
+                    // _BIF 4 Design Voltage - average between BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [4])
+                    Local5 = DerefOf (Local1 [4])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [4] = (Local4 + Local5) / 2
+                    }
+                    // _BIF 5 Design Capacity of Warning - add BAT0 and BAT1 values
+                    Local0 [5] = DerefOf (Local0 [5]) + DerefOf (Local1 [5])
+                    // _BIF 6 Design Capacity of Low - add BAT0 and BAT1 values
+                    Local0 [6] = DerefOf (Local0 [6]) + DerefOf (Local1 [6])
+                    // _BIF 7 Battery Capacity Granularity 1 - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [7])
+                    Local5 = DerefOf (Local1 [7])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [7] = Local4 + Local5
+                    }
+                    // _BIF 8 Battery Capacity Granularity 2 - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [8])
+                    Local5 = DerefOf (Local1 [8])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [8] = Local4 + Local5
+                    }
+                    // _BIF 9 Model Number - concatenate BAT0 and BAT1 values
+                    Local0 [0x09] = Concatenate (Concatenate (DerefOf (Local0 [0x09]), " / "), DerefOf (Local1 [0x09]))
+                    // _BIF a Serial Number - concatenate BAT0 and BAT1 values
+                    Local0 [0x0a] = Concatenate (Concatenate (DerefOf (Local0 [0x0a]), " / "), DerefOf (Local1 [0x0a]))
+                    // _BIF b Battery Type - concatenate BAT0 and BAT1 values
+                    Local0 [0x0b] = Concatenate (Concatenate (DerefOf (Local0 [0x0b]), " / "), DerefOf (Local1 [0x0b]))
+                    // _BIF c OEM Information - concatenate BAT0 and BAT1 values
+                    Local0 [0x0c] = Concatenate (Concatenate (DerefOf (Local0 [0x0c]), " / "), DerefOf (Local1 [0x0c]))
+                }
+
+                Return (Local0)
+            } // _BIF
+
+            Method (_BIX)
+            {
+                // Local0 BAT0._BIX
+                // Local1 BAT1._BIX
+                // Local2 BAT0._STA
+                // Local3 BAT1._STA
+                // Local4/Local5 scratch
+
+                // gather and validate data from BAT0
+                Local0 = ^^BAT0._BIX ()
+                Local2 = ^^BAT0._STA ()
+                If (0x1f == Local2)
+                {
+                    // check for invalid design capacity
+                    Local4 = DerefOf (Local0 [2])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                    // check for invalid last full charge capacity
+                    Local4 = DerefOf (Local0 [3])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                    // check for invalid design voltage
+                    Local4 = DerefOf (Local0 [5])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                }
+                // gather and validate data from BAT1
+                Local1 = ^^BAT1._BIX ()
+                Local3 = ^^BAT1._STA ()
+                If (0x1f == Local3)
+                {
+                    // check for invalid design capacity
+                    Local4 = DerefOf (Local1 [2])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                    // check for invalid last full charge capacity
+                    Local4 = DerefOf (Local1 [3])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                    // check for invalid design voltage
+                    Local4 = DerefOf (Local1 [5])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                }
+                // find primary and secondary battery
+                If (0x1f != Local2 && 0x1f == Local3)
+                {
+                    // make primary use BAT1 data
+                    Local0 = Local1 // BAT1._BIX result
+                    Local2 = Local3 // BAT1._STA result
+                    Local3 = 0  // no secondary battery
+                }
+                // combine batteries into Local0 result if possible
+                If (0x1f == Local2 && 0x1f == Local3)
+                {
+                    // _BIX 0 Revision - leave BAT0 value
+                    // _BIX 1 Power Unit - leave BAT0 value
+                    // _BIX 2 Design Capacity - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [2])
+                    Local5 = DerefOf (Local1 [2])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [2] = Local4 + Local5
+                    }
+                    // _BIX 3 Last Full Charge Capacity - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [3])
+                    Local5 = DerefOf (Local1 [3])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [3] = Local4 + Local5
+                    }
+                    // _BIX 4 Battery Technology - leave BAT0 value
+                    // _BIX 5 Design Voltage - average between BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [5])
+                    Local5 = DerefOf (Local1 [5])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [5] = (Local4 + Local5) / 2
+                    }
+                    // _BIX 6 Design Capacity of Warning - add BAT0 and BAT1 values
+                    Local0 [6] = DerefOf (Local0 [6]) + DerefOf (Local1 [6])
+                    // _BIX 7 Design Capacity of Low - add BAT0 and BAT1 values
+                    Local0 [7] = DerefOf (Local0 [7]) + DerefOf (Local1 [7])
+                    // _BIX 8 Cycle Count - average between BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [8])
+                    Local5 = DerefOf (Local1 [8])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [8] = (Local4 + Local5) / 2
+                    }
+                    // _BIX 9 Measurement Accuracy - average between BAT0 and BAT1 values
+                    Local0 [9] = (DerefOf (Local0 [9]) + DerefOf (Local1 [9])) / 2
+                    // _BIX 0xa Max Sampling Time - average between BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [0xa])
+                    Local5 = DerefOf (Local1 [0xa])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [0xa] = (Local4 + Local5) / 2
+                    }
+                    // _BIX 0xb Min Sampling Time - average between BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [0xb])
+                    Local5 = DerefOf (Local1 [0xb])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [0xb] = (Local4 + Local5) / 2
+                    }
+                    // _BIX 0xc Max Averaging Interval - average between BAT0 and BAT1 values
+                    Local0 [0xc] = (DerefOf (Local0 [0xc]) + DerefOf (Local1 [0xc])) / 2
+                    // _BIX 0xd Min Averaging Interval - average between BAT0 and BAT1 values
+                    Local0 [0xd] = (DerefOf (Local0 [0xd]) + DerefOf (Local1 [0xd])) / 2
+                    // _BIX 0xe Battery Capacity Granularity 1 - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [0xe])
+                    Local5 = DerefOf (Local1 [0xe])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [0xe] = Local4 + Local5
+                    }
+                    // _BIX 0xf Battery Capacity Granularity 2 - add BAT0 and BAT1 values
+                    Local4 = DerefOf (Local0 [0xf])
+                    Local5 = DerefOf (Local1 [0xf])
+                    If (0xffffffff != Local4 && 0xffffffff != Local5)
+                    {
+                        Local0 [0xf] = Local4 + Local5
+                    }
+                    // _BIX 10 Model Number - concatenate BAT0 and BAT1 values
+                    Local0 [0x10] = Concatenate (Concatenate (DerefOf (Local0 [0x10]), " / "), DerefOf (Local1 [0x10]))
+                    // _BIX 11 Serial Number - concatenate BAT0 and BAT1 values
+                    Local0 [0x11] = Concatenate (Concatenate (DerefOf (Local0 [0x11]), " / "), DerefOf (Local1 [0x11]))
+                    // _BIX 12 Battery Type - concatenate BAT0 and BAT1 values
+                    Local0 [0x12] = Concatenate (Concatenate (DerefOf (Local0 [0x12]), " / "), DerefOf (Local1 [0x12]))
+                    // _BIX 13 OEM Information - concatenate BAT0 and BAT1 values
+                    Local0 [0x13] = Concatenate (Concatenate (DerefOf (Local0 [0x13]), " / "), DerefOf (Local1 [0x13]))
+                    // _BIX 14 Battery Swapping Capability - leave BAT0 value for now
+                }
+                Return (Local0)
+            } // _BIX
+
+            Method (_BST)
+            {
+                // Local0 BAT0._BST
+                // Local1 BAT1._BST
+                // Local2 BAT0._STA
+                // Local3 BAT1._STA
+                // Local4/Local5 scratch
+
+                // gather battery data from BAT0
+                Local0 = ^^BAT0._BST ()
+                Local2 = ^^BAT0._STA ()
+                If (0x1f == Local2)
+                {
+                    // check for invalid remaining capacity
+                    Local4 = DerefOf (Local0 [2])
+                    If (!Local4 || Ones == Local4) { Local2 = 0; }
+                }
+                // gather battery data from BAT1
+                Local1 = ^^BAT1._BST ()
+                Local3 = ^^BAT1._STA ()
+                If (0x1f == Local3)
+                {
+                    // check for invalid remaining capacity
+                    Local4 = DerefOf (Local1 [2])
+                    If (!Local4 || Ones == Local4) { Local3 = 0; }
+                }
+                // find primary and secondary battery
+                If (0x1f != Local2 && 0x1f == Local3)
+                {
+                    // make primary use BAT1 data
+                    Local0 = Local1 // BAT1._BST result
+                    Local2 = Local3 // BAT1._STA result
+                    Local3 = 0  // no secondary battery
+                }
+                // combine batteries into Local0 result if possible
+                If (0x1f == Local2 && 0x1f == Local3)
+                {
+                    // _BST 0 - Battery State - if one battery is charging, then charging, else discharging
+                    Local4 = DerefOf (Local0 [0])
+                    Local5 = DerefOf (Local1 [0])
+                    If (Local4 != Local5)
+                    {
+                        If (Local4 == 2 || Local5 == 2)
+                        {
+                            // 2 = charging
+                            Local0 [0] = 2
+                        }
+                        ElseIf (Local4 == 1 || Local5 == 1)
+                        {
+                            // 1 = discharging
+                            Local0 [0] = 1
+                        }
+                        ElseIf (Local4 == 3 || Local5 == 3)
+                        {
+                            Local0 [0] = 3
+                        }
+                        ElseIf (Local4 == 4 || Local5 == 4)
+                        {
+                            // critical
+                            Local0 [0] = 4
+                        }
+                        ElseIf (Local4 == 5 || Local5 == 5)
+                        {
+                            // critical and discharging
+                            Local0 [0] = 5
+                        }
+                        // if none of the above, just leave as BAT0 is
+                    }
+
+                    // _BST 1 - Battery Present Rate - add BAT0 and BAT1 values
+                    Local0 [1] = DerefOf (Local0 [1]) + DerefOf (Local1 [1])
+                    // _BST 2 - Battery Remaining Capacity - add BAT0 and BAT1 values
+                    Local0 [2] = DerefOf (Local0 [2]) + DerefOf (Local1 [2])
+                    // _BST 3 - Battery Present Voltage - average between BAT0 and BAT1 values
+                    Local0 [3] = (DerefOf (Local0 [3]) + DerefOf (Local1 [3])) / 2
+                }
+                Return (Local0)
+            } // _BST
+        } // BATC
+    } // Scope (...)
+}
+//EOF

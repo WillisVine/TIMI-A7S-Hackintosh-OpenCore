@@ -1,1 +1,38 @@
-IyDlm57pgIDkuI4gV2luZG93cyDlkK/liqjkv53miqTvvIhUSU1JIEE3U++8iQoK5pysIEVGSSDku4XlnKgqKueLrOeri+WuieijheebmCAvIFUg55uYKirkuIrov5DooYzvvIzlhajnqIvmnKrmlLnliqjmnKzmnLrlhoXnva7no4Hnm5jnmoQgV2luZG93cyBFRkkg57O757uf5YiG5Yy644CC6Iul5bey5oqKIE9wZW5Db3JlIOijhei/m+WGhee9ruebmO+8jOaIlumcgOimgeaBouWkje+8jOaMieS4i+i/sOatpemqpOWbnumAgOOAggoKIyMgQS4g5Y+q5YGa5LqGIFUg55uY5byV5a+877yI5b2T5YmN6buY6K6k5oOF5Ya177yM5o6o6I2Q77yJCi0g5peg6ZyA5Lu75L2V5Zue6YCA44CC5ouU5o6JIFUg55uY77yM5byA5py66L+bIEJJT1PvvIhGMu+8ieaIluWQr+WKqOiPnOWNle+8iEYxMu+8iemAiSAqKldpbmRvd3MgQm9vdCBNYW5hZ2VyKiog5Y2z5Y+v77yMV2luZG93cyDlrozlhajkuI3lj5flvbHlk43jgIIKLSDmnKzlt6XkvZzljLrvvIhgYTdzLW9jL2DvvInlj6rmmK/phY3nva7mlofku7bvvIzkuI3mjqXop6bnoaznm5jlvJXlr7zjgIIKCiMjIEIuIOW3suaKiiBPcGVuQ29yZSDlhpnlhaXlhoXnva7nm5ggRUZJIOWIhuWMugoxLiDku6XnrqHnkIblkZjmiZPlvIAgUG93ZXJTaGVsbO+8jOaMgui9vSBFU1DvvJoKICAgYGBgcG93ZXJzaGVsbAogICAkZXNwID0gKEdldC1QYXJ0aXRpb24gLURpc2tOdW1iZXIgMCAtSXNTeXN0ZW0gLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUpCiAgICMg5oiW5omL5Yqo77yaZGlza3BhcnQgLT4gc2VsZWN0IGRpc2sgMCAtPiBzZWxlY3QgcGFydGl0aW9uIDxFU1A+IC0+IGFzc2lnbiBsZXR0ZXI9WgogICBtb3VudHZvbCBaOiAvcyAgICAgICAgIyDmjILovb0gRVNQIOWIsCBaOgogICBgYGAKMi4g5Yig6Zmk6Ieq5bex5pS+6L+bIGAvRUZJL0JPT1Rg44CBYC9FRkkvT0NgIOeahOebruW9le+8jCoq5Y+q5Yig5L2g5paw5aKe55qEKirvvIzkv53nlZkgYEVGSS9NaWNyb3NvZnRg44CBYEVGSS9Cb290L2Jvb3RtZ2Z3LmVmaWDvvJoKICAgYGBgcG93ZXJzaGVsbAogICBSZW1vdmUtSXRlbSAtUmVjdXJzZSAtRm9yY2UgWjpcRUZJXE9DIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlCiAgICMg6Iul5pu+5oqKIEJPT1R4NjQg6KaG55uW5YiwIEVGSVxCT09UXEJPT1RYNjQuRUZJ77yM6K+36L+Y5Y6f5Li65Y6f5b6u6L2v5byV5a+85ZCNCiAgIGBgYAozLiDmgaLlpI0gV2luZG93cyDlkK/liqjpobnvvIjoi6XooqvmlLnvvInvvJoKICAgYGBgcG93ZXJzaGVsbAogICBiY2Rib290IEM6XFdpbmRvd3MgL3MgWjogL2YgVUVGSQogICBgYGAKNC4g5Y246L2977yaYG1vdW50dm9sIFo6IC9kYAoKIyMgQy4g5Yig6ZmkIG1hY09TIOWIhuWMugotIOejgeebmOeuoeeQhu+8iGBkaXNrbWdtdC5tc2Ng77yJ6YeM5Yig6ZmkIG1hY09TIOeahCBBUEZTIOWIhuWMuu+8m0VTUCDoi6XooqsgbWFjT1Mg6YeN5bu677yM5oyJIEIg5q2l6aqk6L+Y5Y6f5b6u6L2v5byV5a+844CCCgojIyBELiBCSU9TIOWbnuWIsOm7mOiupAotIEYyIOKGkiDmgaLlpI0gU2VjdXJlIEJvb3QgLyDlkK/liqjpobrluo/pu5jorqTvvIhMb2FkIE9wdGltaXplZCBEZWZhdWx0c++8ie+8jFdpbmRvd3Mg5Lya6Ieq5Yqo6YeN5paw5o6l566h44CCCgojIyBFLiBOVlJBTSAvIGJvb3QtYXJncyDmrovnlZkKLSBPcGVuQ29yZSDlkK/nlKjkuoYgYFdyaXRlRmxhc2hg77yM5Y+v6IO95ZyoIE5WUkFNIOWGmSBgYm9vdC1hcmdzYC9gY3NyLWFjdGl2ZS1jb25maWdg44CC5byA5py66L+bIE9wZW5Db3JlIOW3peWFt+iPnOWNlemAiSAqKlJlc2V0IE5WUkFNKirvvIhgUmVzZXROdnJhbUVudHJ5LmVmaWDvvInmuIXnqbrljbPlj6/jgIIKCiMjIOWFs+mUruWuieWFqOivtOaYjgotICoq5pysIEVGSSDliLvmhI/kuI3lkKsqKiBOdWxsTW90aC9BTUZJUGFzcyDnrYnmlL7lrr0gU0lQIOeahOWunumqjOaApyBOVklESUEg6amx5Yqo77yMYGNzci1hY3RpdmUtY29uZmlnYCDku4Xorr7mnIDlsI/lgLzvvIgweDA377yM6LCD6K+V55So77yJ44CC5aaC6ZyA5a6M5YWo5oGi5aSNIG1hY09TIOerryBTSVDvvIzov5sgbWFjT1Mg5ZCOIGBjc3J1dGlsIGVuYWJsZWDjgIIKLSDku7vkvZXml7blgJkqKuS4jeimgSoq5Yig6ZmkIGBFRkkvTWljcm9zb2Z0L0Jvb3QvYm9vdG1nZncuZWZpYO+8m+WIoOS6huS8muWvvOiHtCBXaW5kb3dzIOaXoOazleW8leWvvO+8jOmcgCBCLjMg55qEIGBiY2Rib290YCDph43lu7rjgIIK
+# 回退与 Windows 启动保护（TIMI A7S）
+
+本 EFI 仅在**独立安装盘 / U 盘**上运行，全程未改动本机内置磁盘的 Windows EFI 系统分区。若已把 OpenCore 装进内置盘，或需要恢复，按下述步骤回退。
+
+## A. 只做了 U 盘引导（当前默认情况，推荐）
+- 无需任何回退。拔掉 U 盘，开机进 BIOS（F2）或启动菜单（F12）选 **Windows Boot Manager** 即可，Windows 完全不受影响。
+- 本工作区（`a7s-oc/`）只是配置文件，不接触硬盘引导。
+
+## B. 已把 OpenCore 写入内置盘 EFI 分区
+1. 以管理员打开 PowerShell，挂载 ESP：
+   ```powershell
+   $esp = (Get-Partition -DiskNumber 0 -IsSystem -ErrorAction SilentlyContinue)
+   # 或手动：diskpart -> select disk 0 -> select partition <ESP> -> assign letter=Z
+   mountvol Z: /s        # 挂载 ESP 到 Z:
+   ```
+2. 删除自己放进 `/EFI/BOOT`、`/EFI/OC` 的目录，**只删你新增的**，保留 `EFI/Microsoft`、`EFI/Boot/bootmgfw.efi`：
+   ```powershell
+   Remove-Item -Recurse -Force Z:\EFI\OC -ErrorAction SilentlyContinue
+   # 若曾把 BOOTx64 覆盖到 EFI\BOOT\BOOTX64.EFI，请还原为原微软引导名
+   ```
+3. 恢复 Windows 启动项（若被改）：
+   ```powershell
+   bcdboot C:\Windows /s Z: /f UEFI
+   ```
+4. 卸载：`mountvol Z: /d`
+
+## C. 删除 macOS 分区
+- 磁盘管理（`diskmgmt.msc`）里删除 macOS 的 APFS 分区；ESP 若被 macOS 重建，按 B 步骤还原微软引导。
+
+## D. BIOS 回到默认
+- F2 → 恢复 Secure Boot / 启动顺序默认（Load Optimized Defaults），Windows 会自动重新接管。
+
+## E. NVRAM / boot-args 残留
+- OpenCore 启用了 `WriteFlash`，可能在 NVRAM 写 `boot-args`/`csr-active-config`。开机进 OpenCore 工具菜单选 **Reset NVRAM**（`ResetNvramEntry.efi`）清空即可。
+
+## 关键安全说明
+- **本 EFI 刻意不含** NullMoth/AMFIPass 等放宽 SIP 的实验性 NVIDIA 驱动，`csr-active-config` 仅设最小值（0x07，调试用）。如需完全恢复 macOS 端 SIP，进 macOS 后 `csrutil enable`。
+- 任何时候**不要**删除 `EFI/Microsoft/Boot/bootmgfw.efi`；删了会导致 Windows 无法引导，需 B.3 的 `bcdboot` 重建。

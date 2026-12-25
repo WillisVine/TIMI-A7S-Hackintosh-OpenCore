@@ -1,1 +1,35 @@
-IyDnoazku7bpqozmlLbmuIXljZXvvIjnnJ/mnLrov5vns7vnu5/lkI7pgJDpobnmiZPli77vvIkKCiMjIOaYvuekuiAvIEdQVQotIFsgXSDlhoXlsY/ngrnkuq7jgIHliIbovqjnjofmraPnoa7vvIzml6DoirHlsY8v6buR5bGP77yITm9vdGVkUmVk77yMaUdQVSBgUGNpUm9vdCgweDEpL1BjaSgweDgsMHgxKS9QY2koMHgwLDB4MClg77yJCi0gWyBdIOS6ruW6puW/q+aNt+mUriArIOWwj+WkqumYs++8iFNTRFQtUE5MRu+8muacrOacuiBMQ0Qg5ZyoIEdQMTcuVkdBXy5MQ0TvvIxfQkNML19CQ00g5bey5a2Y5Zyo77yM6YCa5bi45peg6ZyAIFNTRFTvvJvlpoLml6DosIPoioLlho3ooaUgUE5MRu+8iQotIFsgXSDni6zmmL4gUlRYMzA2MCDlt7Lmlq3vvIhpb3JlZyDph4zml6AgTlZJRElBIGZyYW1lYnVmZmVyIC8g57O757uf5oql5ZGK5Y+q5pyJIEFNRO+8iQotIFsgXSBDaHJvbWUvVlNDb2RlIOmmluWQr+WKqOWmguWNoemhv++8jOaMieWPguiAg+mhueebruWFs+ehrOS7tuWKoOmAnwoKIyMg6Z+z6aKRCi0gWyBdIOaJrOWjsOWZqOWHuuWjsO+8iEFMQzI1NiBsYXlvdXQ9MTHvvJvkuI3lk43mjaIgMy81LzE1LzE2LzIxLzMx4oCm77yJCi0gWyBdIOiAs+acuuaPkuaLlOWIh+aNogotIFsgXSDpuqblhYvpo47lvZXpn7PvvIhBTUQgQ2V6YW5uZSDmlbDlrZfpuqbluLjop4HpnIAgQXV4S0PvvIzlj4LogIPlsI/nsbPpobnnm64gZW5oYW5jZW1lbnRzX21pY3JvcGhvbmXvvIkKCiMjIOi+k+WFpQotIFsgXSDplK7nm5jlhajpg6jplK7vvIhWb29kb29QUzJLZXlib2FyZO+8jOacrOacuiBLQkMwPUZVSjc0MDHvvIkKLSBbIF0g6Kem5o6n5p2/5aSa5oyH5omL5Yq/77yIVm9vZG9vSTJDK0kyQ0hJRO+8jFRQRDDvvIkKLSBbIF0g6Kem5pG45p2/54K55oyJL+aLluaLve+8m+iLpeWkseeBteS8mOWFiOafpSBHUElPIOS4reaWrQoKIyMg572R57ucCi0gWyBdIFdpLUZp77yIaXRsd20gKyBIZWxpUG9ydO+8jEFYMjAwIGA4MDg2OjI3MjNg77yb5rOo5oSPIEFpcnBvcnRJdGx3bSDkuI4gaXRsd20g5LiN6IO95ZCM5pe277yJCi0gWyBdIOiTneeJme+8iEludGVsQmx1ZXRvb3RoRmlybXdhcmUrQmx1ZVRvb2xGaXh1cO+8jEFYMjAwIEJUIGA4MDg3OjAwMjlg77yJCi0gWyBdIOaciee6v++8iFJlYWx0ZWsgODE2OO+8jOijhSBSZWFsdGVrODE2OCBrZXh0IOaIliBVU0Ig572R5Y2h77yJCgojIyDnlLXmupAgLyDnlLXmsaAKLSBbIF0g6I+c5Y2V5qCP55S16YeP55m+5YiG5q+U44CB5YWF5pS+55S154q25oCB77yIU01DQmF0dGVyeU1hbmFnZXIg55u06K+75Y6f55SfIEJBVDDvvIkKLSBbIF0g552h55yg5ZSk6YaS77yI5ZCI55uW552h44CB5byA55uW6YaS77yb5LiN552h5YiZ5YqgIFNTRFQtUFRTV0FLICsgX1BUUy9fV0FLIOaUueWQje+8jOWPguiAg+Wwj+exs+mhueebru+8iQotIFsgXSDnu63oiKrkuI7lj5Hng63vvIjlj4LogIPpobnnm67lj43ppoggQ2V6YW5uZSDpu5Hoi7nmnpzlgY/pq5jlip/ogJfvvIzlj6/oo4UgQU1EIFBvd2VyIEdhZGdldCAvIHJ5emVuYWRqIOiwg+S8mO+8iQoKIyMgVVNCCi0gWyBdIOaJgOacieeJqeeQhuWPo+WPr+eUqOOAgeaMiemAn+W6puivhuWIq++8iOijheWujOeUqCBVU0JUb29sQm94IOmHjeWumuWItuabv+aNoiBVU0JNYXAua2V4dO+8jOWGjeWFsyBYaGNpUG9ydExpbWl077yJCgojIyDlhbblroMKLSBbIF0g5pGE5YOP5aS077yIVVNC77yMV0NBTSDlnKggWEhDMS5SSFVCLlBSVDPvvIkKLSBbIF0g6K+75Y2h5Zmo77yI6Iul5pyJ77yMUmVhbHRla0NhcmRSZWFkZXLvvIkKLSBbIF0g5bqP5YiX5Y+3L+Wei+WPt+ato+W4uO+8iOWFs+S6juacrOacuu+8ie+8myoq5LiNKirnlKjlh7rljoLpu5jorqTkuInnoIHkuIogaUNsb3VkCg==
+# 硬件验收清单（真机进系统后逐项打勾）
+
+## 显示 / GPU
+- [ ] 内屏点亮、分辨率正确，无花屏/黑屏（NootedRed，iGPU `PciRoot(0x1)/Pci(0x8,0x1)/Pci(0x0,0x0)`）
+- [ ] 亮度快捷键 + 小太阳（SSDT-PNLF：本机 LCD 在 GP17.VGA_.LCD，_BCL/_BCM 已存在，通常无需 SSDT；如无调节再补 PNLF）
+- [ ] 独显 RTX3060 已断（ioreg 里无 NVIDIA framebuffer / 系统报告只有 AMD）
+- [ ] Chrome/VSCode 首启动如卡顿，按参考项目关硬件加速
+
+## 音频
+- [ ] 扬声器出声（ALC256 layout=11；不响换 3/5/15/16/21/31…）
+- [ ] 耳机插拔切换
+- [ ] 麦克风录音（AMD Cezanne 数字麦常见需 AuxKC，参考小米项目 enhancements_microphone）
+
+## 输入
+- [ ] 键盘全部键（VoodooPS2Keyboard，本机 KBC0=FUJ7401）
+- [ ] 触控板多指手势（VoodooI2C+I2CHID，TPD0）
+- [ ] 触摸板点按/拖拽；若失灵优先查 GPIO 中断
+
+## 网络
+- [ ] Wi-Fi（itlwm + HeliPort，AX200 `8086:2723`；注意 AirportItlwm 与 itlwm 不能同时）
+- [ ] 蓝牙（IntelBluetoothFirmware+BlueToolFixup，AX200 BT `8087:0029`）
+- [ ] 有线（Realtek 8168，装 Realtek8168 kext 或 USB 网卡）
+
+## 电源 / 电池
+- [ ] 菜单栏电量百分比、充放电状态（SMCBatteryManager 直读原生 BAT0）
+- [ ] 睡眠唤醒（合盖睡、开盖醒；不睡则加 SSDT-PTSWAK + _PTS/_WAK 改名，参考小米项目）
+- [ ] 续航与发热（参考项目反馈 Cezanne 黑苹果偏高功耗，可装 AMD Power Gadget / ryzenadj 调优）
+
+## USB
+- [ ] 所有物理口可用、按速度识别（装完用 USBToolBox 重定制替换 USBMap.kext，再关 XhciPortLimit）
+
+## 其它
+- [ ] 摄像头（USB，WCAM 在 XHC1.RHUB.PRT3）
+- [ ] 读卡器（若有，RealtekCardReader）
+- [ ] 序列号/型号正常（关于本机）；**不**用出厂默认三码上 iCloud

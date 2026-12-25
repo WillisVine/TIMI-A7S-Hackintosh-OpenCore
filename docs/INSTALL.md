@@ -1,1 +1,35 @@
-IyBUSU1JIEE3UyAoVE0yMDM3KSBtYWNPUyDpu5Hoi7nmnpwgRUZJIOKAlCDlronoo4XkuI7pqozmlLYKCuebruagh+acuuWei++8mlRJTUkgQTdTIC8g5Li75p2/IFRNMjAzNyDCtyBSeXplbiA3IDU4MDBIIChDZXphbm5lLCA4Qy8xNlQpIMK3IFJUWCAzMDYwIExhcHRvcCDCtyBBWDIwMCDCtyBSZWFsdGVrIEFMQzI1NiDCtyBTeW5hcHRpY3MgSTJDLUhJRCDop6bmjqfmnb8KCiMjIDAuIOacrCBFRkkg55qE6K6+6K6h5YmN5o+Q77yI5Z+65LqO5pys5py65Y+N57yW6K+R55qEIERTRFTvvIkKLSAqKuWOn+eUnyBFQyoq77yaYFxfU0IuUENJMC5MUEMwLkhfRUNg77yIUE5QMEMwOe+8ieW3suWtmOWcqCDihpIgKirkuI3kvb/nlKgqKiBGYWtlRUPvvIhTU0RULUVD77yJ77yM5ZCm5YiZ5Lya5Yay56qB44CCCi0gKirljp/nlJ/nlLXmsaAqKu+8mmBcX1NCLlBDSTAuTFBDMC5IX0VDLkJBVDBgIOiHquW4piBgX0JTVGAvYF9CSVhgIOKGkiDnlLEgU01DQmF0dGVyeU1hbmFnZXIg55u06K+777yMKirnpoHnlKgqKiBgX0JTVC9fQklYYCDmlLnlkI3jgIIKLSAqKuinpuaOp+advyoq77yaYFxfU0IuSTJDRC5UUEQwYCA9IE1TRlQwMDAx77yM5oyC5ZyoIEFNRCBJMkPvvIhBTURJMDAxMO+8ie+8jOi1sCBWb29kb29JMkMgKyBWb29kb29JMkNISUTjgIIKLSAqKuWjsOWNoSoq77yaQUMyNTbvvIzmjILlnKggR1AxN++8iGBQY2lSb290KDB4MSkvUGNpKDB4OCwweDEpL1BjaSgweDAsMHg2KWDvvInvvIxsYXlvdXQ9MTEg6LW35omL44CCCi0gKirni6zmmL4qKu+8mlJUWCAzMDYwID0gYFwgX1NCLlBDSTAuR1BQMC5QRUdQYO+8jERTRFQg5bey5pyJIGBfUFMzYC9gX0RTTWAg5pat55S16Lev5b6EIOKGkiBTU0RULU5vSHliR2Z4IOWcqCBEYXJ3aW4g5LiL5pat54us5pi+77yM55So5qC45pi+44CCCgojIyAxLiDliLbkvZzlronoo4UgVSDnm5jvvIjlnKggV2luZG93cyDkuIrvvIkKMS4g5LiL6L29IG1hY09TIOmVnOWDj++8iFNvbm9tYSAxNS5477yM5o6o6I2Q5YWI6LeR56iz5a6a54mI77yM5LiN6KaB55u05o6l5LiKIFRhaG9lIDI277yJ44CCCjIuIOeUqOmVnOWDj+W3peWFt+WGmeWFpSBVIOebmOW5tui/mOWOnyBFRkkg5YiG5Yy677yM5oqK5pysIGBFRkkvYCAqKuaVtOS4qioq6KaG55uW6L+bIFUg55uYIEVGSSDliIbljLrmoLnnm67lvZXjgIIKMy4gKirmnKwgRUZJIOW3suiHquW4pueahOS6jOi/m+WItioq77yI57uPIGBjZG4uZ2gtcHJveHkub3JnYCDkuIvovb3lubbop6PljIXvvIxPcGVuQ29yZSDlt7Llr7nlrpjmlrkgU0hBMjU2IOagoemqjO+8ie+8mgogICAtIGBFRkkvQk9PVC9CT09UeDY0LmVmaWDjgIFgRUZJL09DL0RyaXZlcnMve09wZW5SdW50aW1lLE9wZW5IZnNQbHVzLFJlc2V0TnZyYW1FbnRyeSxUb2dnbGVTaXBFbnRyeSxPcGVuQ2Fub3B5fS5lZmlg44CBYEVGSS9PQy9Ub29scy9PcGVuU2hlbGwuZWZpYO+8iE9wZW5Db3JlIDEuMC4477yJCiAgIC0gYEVGSS9PQy9LZXh0cy9gIOWFsSAqKjIzIOS4qiBrZXh0KirvvIjlkKvkuozov5vliLbvvInvvJpMaWx1IDEuNy4yLCBWaXJ0dWFsU01DIDEuMy44KCtTTUNCYXR0ZXJ5TWFuYWdlci9TTUNMaWdodFNlbnNvciksIEFwcGxlTUNFUmVwb3J0ZXJEaXNhYmxlciwgQU1EUnl6ZW5DUFVQb3dlck1hbmFnZW1lbnQgMC43LjIsIFNNQ0FNRFByb2Nlc3NvciAxLjAuMSwgQW1kVHNjU3luYyAyLjAuMCwgTm9vdGVkUmVkIDAuOC4xMCwgTlZNZUZpeCAxLjEuMywgUmVzdHJpY3RFdmVudHMgMS4xLjYsIERlYnVnRW5oYW5jZXIgMS4xLjEsIFZvb2Rvb0kyQyAyLjkuMSgrR1BJTy9TZXJ2aWNlcy9JbnB1dCkrVm9vZG9vSTJDSElELCBWb29kb29QUzJDb250cm9sbGVyIDIuMy43KCtLZXlib2FyZCksIEJyaWdodG5lc3NLZXlzLCBFQ0VuYWJsZXIgMS4wLjYsIGl0bHdtIDIuMy4wLCBJbnRlbEJsdWV0b290aEZpcm13YXJlIDIuNC4wKCtJbnRlbEJUUGF0Y2hlciksIEJsdWVUb29sRml4dXAgMi43LjIsIEFwcGxlQUxDIDEuOS44LCBVU0JNYXAo5Y2g5L2NLOW3suemgeeUqCkKICAgLSAqKuazqOaEjyBOb290ZWRSZWQgMC44LjEwIOS4uuWumOaWuSByZWxlYXNlKirvvJvoi6XpppblkK/liqjoirHlsY/vvIzpnIDmjaLlj4LogIPpobnnm67nmoToh6rnvJbor5EgbWFzdGVyIOaehOW7uuabv+aNoiBgRUZJL09DL0tleHRzL05vb3RlZFJlZC5rZXh0YOOAggo0LiDlj6/pgInvvJroi6XopoHnlKggT3BlbkNhbm9weSDlm77lvaLoj5zljZXvvIzpnIDoh6rooYzmlL7lhaUgYEVGSS9PQy9SZXNvdXJjZXMvYCDkuLvpopjvvIzmioogYE1pc2M+Qm9vdD5QaWNrZXJNb2RlYCDmlLkgYEV4dGVybmFsYO+8jOW5tuWcqCBjb25maWcg5ZCv55SoIGBPcGVuQ2Fub3B5LmVmaWDjgILlvZPliY3kuLogQnVpbHRpbiDmlofmnKzpgInmi6nlmajvvIzml6AgUmVzb3VyY2VzIOS5n+iDveWQr+WKqOOAggoKIyMgMi4gQklPUyDorr7nva7vvIjlvIDmnLogRjLvvIkKLSBTZWN1cmUgQm9vdO+8mioqRGlzYWJsZWQqKgotIFNBVEHvvJpBSENJCi0g5pi+5a2YIC8gVU1B77ya6buY6K6k77yITm9vdGVkUmVkIOivuyBpR1BV77yJCi0g6Iul5Y+v5YWzIGRHUFXvvJrlj6/lhbPvvJvlkKbliJnnlLEgU1NEVC1Ob0h5YkdmeCDlnKggbWFjT1Mg5YaF5patCgojIyAzLiDpppbmrKHlkK/liqgKLSBGMTIg6YCJIFVFRkkgVSDnm5jov5sgT3BlbkNvcmUg4oaSIOmAiSBJbnN0YWxsIG1hY09T44CCCi0g5Y2h5L2P5pe255yLIHZlcmJvc2XvvIjlt7LluKYgYC12YO+8iei+k+WHuu+8jOiusOW9leacgOWQjuWHoOihjOWvueeFpyBgZG9jcy9BQ0NFUFRBTkNFLm1kYCDmjpLmn6XjgIIKCiMjIDQuIOWFs+mUruW+hemqjOivgemhue+8iOaXoOazleWcqCBXaW5kb3dzIOS+p+mdmeaAgeehruWumu+8iQotICoqVVNCTWFwIOerr+WPoyoq77ya5pysIGtleHQg5oyJIERTRFQg55qEIFJIVUIvUFJUIOaOqOaWre+8jGNvbm5lY3RvciDnsbvlnovlj6/og73kuI3nsr7noa7jgILoo4Xlpb3ns7vnu5/lkI7lupTot5EgKipVU0JUb29sQm94KirvvIjmiJYgSGFja2ludG9vbO+8ieWcqOecn+acuumHjeaWsOWumuWItu+8jOabv+aNoiBgVVNCTWFwLmtleHRg77yb5Zyo5q2k5LmL5YmN5bu66K6u5Li05pe25oqKIGNvbmZpZyBgS2VybmVsPlF1aXJrcz5YaGNpUG9ydExpbWl0YCDorr4gdHJ1ZSDku6Xkvr/lrprliLbvvIzlrprnqL/lkI7lho3lhbPjgIIKLSAqKk5vb3RlZFJlZCDniYjmnKwqKu+8mlJUWDMwNjArVmVnYSDlubPlj7DlvLrng4jlu7rorq7nlKjlj4LogIPpobnnm67lkIzmrL7oh6rnvJbor5EgbWFzdGVyIOaehOW7uu+8m+WumOaWuSByZWxlYXNlIOWcqOmDqOWIhua4suafk+i3r+W+hOacieiKseWxj+OAggotICoq6Kem5o6n5p2/5Lit5patKirvvJrnoa7orqQgVFBEMCDnmoQgR3Bpb0ludCDnlLEgVm9vZG9vR1BJTyDmjqXnrqHvvJvoi6XkuI3liqjvvIzpnIDkuLogQU1ESTAwMTAg6YCJ5oup5q2j56Gu55qEIFZvb2Rvb0kyQyDlkI7nq6/jgIIKLSAqKlNNQklPUyDllK/kuIDmgKcqKu+8muW3sumaj+acuueUn+aIkOS4gOWll+WUr+S4gOS4ieegge+8m+WQr+eUqCBpQ2xvdWQvaU1lc3NhZ2Ug5YmN5bu66K6u55SoIEdlblNNQklPUyDph43mlrDnlJ/miJDlubbmjInmnLrlnovmoKHpqozjgIIK
+# TIMI A7S (TM2037) macOS 黑苹果 EFI — 安装与验收
+
+目标机型：TIMI A7S / 主板 TM2037 · Ryzen 7 5800H (Cezanne, 8C/16T) · RTX 3060 Laptop · AX200 · Realtek ALC256 · Synaptics I2C-HID 触控板
+
+## 0. 本 EFI 的设计前提（基于本机反编译的 DSDT）
+- **原生 EC**：`\_SB.PCI0.LPC0.H_EC`（PNP0C09）已存在 → **不使用** FakeEC（SSDT-EC），否则会冲突。
+- **原生电池**：`\_SB.PCI0.LPC0.H_EC.BAT0` 自带 `_BST`/`_BIX` → 由 SMCBatteryManager 直读，**禁用** `_BST/_BIX` 改名。
+- **触控板**：`\_SB.I2CD.TPD0` = MSFT0001，挂在 AMD I2C（AMDI0010），走 VoodooI2C + VoodooI2CHID。
+- **声卡**：AC256，挂在 GP17（`PciRoot(0x1)/Pci(0x8,0x1)/Pci(0x0,0x6)`），layout=11 起手。
+- **独显**：RTX 3060 = `\ _SB.PCI0.GPP0.PEGP`，DSDT 已有 `_PS3`/`_DSM` 断电路径 → SSDT-NoHybGfx 在 Darwin 下断独显，用核显。
+
+## 1. 制作安装 U 盘（在 Windows 上）
+1. 下载 macOS 镜像（Sonoma 15.x，推荐先跑稳定版，不要直接上 Tahoe 26）。
+2. 用镜像工具写入 U 盘并还原 EFI 分区，把本 `EFI/` **整个**覆盖进 U 盘 EFI 分区根目录。
+3. **本 EFI 已自带的二进制**（经 `cdn.gh-proxy.org` 下载并解包，OpenCore 已对官方 SHA256 校验）：
+   - `EFI/BOOT/BOOTx64.efi`、`EFI/OC/Drivers/{OpenRuntime,OpenHfsPlus,ResetNvramEntry,ToggleSipEntry,OpenCanopy}.efi`、`EFI/OC/Tools/OpenShell.efi`（OpenCore 1.0.8）
+   - `EFI/OC/Kexts/` 共 **23 个 kext**（含二进制）：Lilu 1.7.2, VirtualSMC 1.3.8(+SMCBatteryManager/SMCLightSensor), AppleMCEReporterDisabler, AMDRyzenCPUPowerManagement 0.7.2, SMCAMDProcessor 1.0.1, AmdTscSync 2.0.0, NootedRed 0.8.10, NVMeFix 1.1.3, RestrictEvents 1.1.6, DebugEnhancer 1.1.1, VoodooI2C 2.9.1(+GPIO/Services/Input)+VoodooI2CHID, VoodooPS2Controller 2.3.7(+Keyboard), BrightnessKeys, ECEnabler 1.0.6, itlwm 2.3.0, IntelBluetoothFirmware 2.4.0(+IntelBTPatcher), BlueToolFixup 2.7.2, AppleALC 1.9.8, USBMap(占位,已禁用)
+   - **注意 NootedRed 0.8.10 为官方 release**；若首启动花屏，需换参考项目的自编译 master 构建替换 `EFI/OC/Kexts/NootedRed.kext`。
+4. 可选：若要用 OpenCanopy 图形菜单，需自行放入 `EFI/OC/Resources/` 主题，把 `Misc>Boot>PickerMode` 改 `External`，并在 config 启用 `OpenCanopy.efi`。当前为 Builtin 文本选择器，无 Resources 也能启动。
+
+## 2. BIOS 设置（开机 F2）
+- Secure Boot：**Disabled**
+- SATA：AHCI
+- 显存 / UMA：默认（NootedRed 读 iGPU）
+- 若可关 dGPU：可关；否则由 SSDT-NoHybGfx 在 macOS 内断
+
+## 3. 首次启动
+- F12 选 UEFI U 盘进 OpenCore → 选 Install macOS。
+- 卡住时看 verbose（已带 `-v`）输出，记录最后几行对照 `docs/ACCEPTANCE.md` 排查。
+
+## 4. 关键待验证项（无法在 Windows 侧静态确定）
+- **USBMap 端口**：本 kext 按 DSDT 的 RHUB/PRT 推断，connector 类型可能不精确。装好系统后应跑 **USBToolBox**（或 Hackintool）在真机重新定制，替换 `USBMap.kext`；在此之前建议临时把 config `Kernel>Quirks>XhciPortLimit` 设 true 以便定制，定稿后再关。
+- **NootedRed 版本**：RTX3060+Vega 平台强烈建议用参考项目同款自编译 master 构建；官方 release 在部分渲染路径有花屏。
+- **触控板中断**：确认 TPD0 的 GpioInt 由 VoodooGPIO 接管；若不动，需为 AMDI0010 选择正确的 VoodooI2C 后端。
+- **SMBIOS 唯一性**：已随机生成一套唯一三码；启用 iCloud/iMessage 前建议用 GenSMBIOS 重新生成并按机型校验。

@@ -1,1 +1,11 @@
-KiB0ZXh0PWF1dG8KKi5kc2wgdGV4dCBlb2w9bGYKKi5wbGlzdCB0ZXh0IGVvbD1sZgoqLm1kIHRleHQgZW9sPWxmCiouZ2l0aWdub3JlIHRleHQgZW9sPWxmCkVGSS8qKi9NYWNPUy8qKiBiaW5hcnkKKi5lZmkgYmluYXJ5CiouYW1sIGJpbmFyeQoqLmtleHQvKiovQ29udGVudHMvTWFjT1MvKiBiaW5hcnkKKi5wbmcgYmluYXJ5CiouaWNucyBiaW5hcnkK
+* text=auto
+*.dsl text eol=lf
+*.plist text eol=lf
+*.md text eol=lf
+*.gitignore text eol=lf
+EFI/**/MacOS/** binary
+*.efi binary
+*.aml binary
+*.kext/**/Contents/MacOS/* binary
+*.png binary
+*.icns binary
